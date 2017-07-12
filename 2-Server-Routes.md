@@ -22,8 +22,8 @@ ___
 ___
 
 ### Check if an entity exists with the given id:  
-`GET http://localhost:3000/api/{entity Category}/exist/{id}`  
-- `Example : GET http://localhost:3000/api/car/exist/1`
+`GET http://localhost:3000/api/{entity Category}/exists/{id}`  
+- `Example : GET http://localhost:3000/api/car/exists/1`
 ___
 
 ### Edit an entity:  
